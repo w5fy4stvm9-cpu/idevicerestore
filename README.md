@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [libimobiledevice](https://github.com/libimobiledevice) project's [idevicerestore](https://github.com/libimobiledevice/idevicerestore). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LGPL-3.0 license is kept unchanged.
+
 # idevicerestore
 
 *A command-line application to restore firmware files to iOS devices.*
